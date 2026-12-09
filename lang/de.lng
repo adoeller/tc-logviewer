@@ -1,0 +1,181 @@
+; German catalog. Keys and values are separated by a tab.
+Open	Datei
+Search	Suche
+Options	Optionen
+Tail	Live
+Follow	Folgen
+Line#	Zeilen
+Sync	Sync
+Filter:	Filter:
+Auto	Auto
+&File	&Datei
+&Open...	Ö&ffnen...
+&Exit	&Beenden
+&Edit	&Bearbeiten
+Copy &Line	&Zeile kopieren
+Copy &All Visible	&Alle sichtbaren Zeilen kopieren
+&View	&Ansicht
+&Line Numbers	&Zeilennummern
+&Word Wrap	Zeilen&umbruch
+&Options...	&Optionen...
+&Search	&Suche
+&Find...	&Suchen...
+Find &Next	&Nächster Treffer
+Find &Previous	&Vorheriger Treffer
+Clear &Find	Suche &zurücksetzen
+F&ilter	&Filter
+&Filter...	&Filter...
+Clear Fi&lter	Filter &zurücksetzen
+&Navigate	&Navigation
+Next &Error	Nächster &Fehler
+Prev E&rror	&Vorheriger Fehler
+Go to &Date/Time...	Zu &Datum/Uhrzeit...
+Go to &Line...	Zu &Zeile...
+&Tail	&Live
+Toggle &Tail	&Live-Modus umschalten
+Copy selected line(s)	Ausgewählte Zeilen kopieren
+Copy line	Zeile kopieren
+Copy all visible	Alle sichtbaren Zeilen kopieren
+Line numbers	Zeilennummern
+Go to date/time	Zu Datum/Uhrzeit
+Go to line	Zu Zeile
+Go to Date/Time	Zu Datum/Uhrzeit
+Go to Line	Zu Zeile
+Go to	Springen
+Line number:	Zeilennummer:
+Date:	Datum:
+Time:	Uhrzeit:
+Find	Suchen
+Clear	Leeren
+Search term:	Suchbegriff:
+Filter by Level	Nach Stufe filtern
+Visible Levels	Sichtbare Stufen
+Other	Sonstige
+Other:	Sonstige:
+Show Line Numbers	Zeilennummern anzeigen
+Show line numbers	Zeilennummern anzeigen
+Digits:	Stellen:
+Minimum digits:	Mindeststellen:
+Word Wrap	Zeilenumbruch
+Word wrap	Zeilenumbruch
+Horizontal scrollbar	Horizontale Bildlaufleiste
+Horizontal Scrollbar (disabled when Word Wrap is on)	Horizontale Bildlaufleiste (ohne Zeilenumbruch)
+ESC closes lister window	Esc schließt den Lister
+Font:	Schrift:
+Font Size:	Schriftgröße:
+Font size:	Schriftgröße:
+Background Color:	Hintergrund:
+Appearance	Darstellung
+Appearance:	Darstellung:
+Follow system setting	Systemeinstellung
+Auto (System)	Auto (System)
+Always light	Immer hell
+Always dark	Immer dunkel
+Edit colors for	Farben bearbeiten für
+Edit colors for:	Farben für:
+Light theme	Helles Design
+Dark theme	Dunkles Design
+View	Ansicht
+Colors	Farben
+Color Rules	Farbregeln
+Format	Format
+OK	OK
+Cancel	Abbrechen
+Settings – LogViewer	Einstellungen – LogViewer
+LogViewer Options	LogViewer-Optionen
+Level	Stufe
+Background	Hintergrund
+Foreground	Vordergrund
+Background:	Hintergrund:
+Foreground:	Vordergrund:
+Pattern:	Muster:
+Pattern (substring):	Muster (Teiltext):
+Enabled	Aktiv
+Use level	Stufe setzen
+Assign level class instead of color:	Stufe statt Farbe zuweisen:
+Use user rules only (disable default levels)	Nur eigene Regeln verwenden
+FG auto	Text auto
+FG Auto	Text auto
+Add	Hinzufügen
+Update	Aktualisieren
+Delete	Löschen
+Auto detect format	Format automatisch erkennen
+Auto-detect format	Format automatisch erkennen
+Force format:	Festes Format:
+Forced Format:	Festes Format:
+Custom mode:	Eigener Modus:
+Custom format definition	Eigenes Format definieren
+Mode	Modus
+Delimiter	Trennzeichen
+Delimiter:	Trennz.:
+Position	Position
+Field roles:	Feldrollen:
+TS start/len:	Zeit Start/Länge:
+LVL start/len:	Stufe Start/Länge:
+SRC start/len:	Quelle Start/Länge:
+THR start/len:	Thread Start/Länge:
+Timestamp field #:	Zeitstempelfeld:
+Level field #:	Stufenfeld:
+Timestamp  Start:	Zeitstempel Start:
+Level      Start:	Stufe Start:
+Len:	Länge:
+Timestamp format:	Zeitstempelformat:
+e.g. YYYY/MM/DD hh:nn:ss.zzz	z. B. YYYY/MM/DD hh:nn:ss.zzz
+Enable tail when opening file	Live-Modus beim Öffnen aktivieren
+Enable tail when opening a file	Live-Modus beim Öffnen aktivieren
+Tail interval (ms):	Intervall (ms):
+Check interval (ms):	Prüfintervall (ms):
+Detected format:	Erkanntes Format:
+Detected format: -	Erkanntes Format: -
+Window BG	Fenster-HG
+Bar Darkmode	Leiste dunkel
+Default:	Standard:
+Custom:	Eigene:
+Previous error	Vorheriger Fehler
+Next error	Nächster Fehler
+Previous warning	Vorherige Warnung
+Next warning	Nächste Warnung
+Previous info	Vorherige Info
+Next info	Nächste Info
+Enable tail	Live-Modus aktivieren
+Follow end of file	Dateiende folgen
+Synchronize by timestamp	Nach Zeitstempel synchronisieren
+Force log format	Logformat vorgeben
+Filter text	Filtertext
+Clear filter	Filter leeren
+Open log file  (Ctrl+O)	Logdatei öffnen (Strg+O)
+Find text in log  (Ctrl+F)	Im Log suchen (Strg+F)
+Previous ERROR  (Shift+F5)	Vorheriger Fehler (Umschalt+F5)
+Next ERROR  (F5)	Nächster Fehler (F5)
+Previous WARN	Vorherige Warnung
+Next WARN	Nächste Warnung
+Previous INFO	Vorherige Info
+Next INFO	Nächste Info
+Watch file for new lines  (F6)	Datei auf neue Zeilen prüfen (F6)
+Auto-scroll to newest line during tail	Automatisch zur neuesten Zeile scrollen
+Open settings dialog	Einstellungen öffnen
+Select automatic detection or force a log format	Format automatisch erkennen oder vorgeben
+Filter visible lines by text  (Ctrl+L)	Sichtbare Zeilen nach Text filtern (Strg+L)
+Look ahead/behind	Kontextzeilen davor/danach
+Clear filter  (Ctrl+Shift+F)	Filter leeren (Strg+Umschalt+F)
+Ready	Bereit
+Unknown	Unbekannt
+Unbekannt	Unbekannt
+Plain	Klartext
+Custom (user-defined)	Benutzerdefiniert
+BG	HG
+FG	VG
+Lines: %d	Zeilen: %d
+Lines: %d | Visible: %d	Zeilen: %d | Sichtbar: %d
+Lines: %d  |  Visible: %d	Zeilen: %d  |  Sichtbar: %d
+%s | %s | %s Byte | Format: %s	%s | %s | %s Byte | Format: %s
+%s  |  %s  |  %s Byte  |  Format: %s	%s  |  %s  |  %s Byte  |  Format: %s
+Select date and time:	Datum und Uhrzeit auswählen:
+TS	Zeit
+Lvl	Stufe
+Src	Quelle
+Thr	Thread
+Default	Standard
+Custom	Eigene
+Language:	Sprache:
+Restart to apply the selected language.	Die Sprachwahl gilt nach einem Neustart.

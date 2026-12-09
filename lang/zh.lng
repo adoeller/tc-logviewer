@@ -1,0 +1,181 @@
+; Simplified Chinese. English text and translation are separated by a tab.
+Open	打开
+Search	搜索
+Options	选项
+Tail	监视
+Follow	跟随
+Line#	行号
+Sync	同步
+Filter:	筛选：
+Auto	自动
+&File	文件(&F)
+&Open...	打开(&O)…
+&Exit	退出(&X)
+&Edit	编辑(&E)
+Copy &Line	复制行(&L)
+Copy &All Visible	复制所有可见行(&A)
+&View	视图(&V)
+&Line Numbers	行号(&L)
+&Word Wrap	自动换行(&W)
+&Options...	选项(&O)…
+&Search	搜索(&S)
+&Find...	查找(&F)…
+Find &Next	查找下一个(&N)
+Find &Previous	查找上一个(&P)
+Clear &Find	清除查找(&F)
+F&ilter	筛选(&I)
+&Filter...	筛选(&F)…
+Clear Fi&lter	清除筛选(&L)
+&Navigate	导航(&N)
+Next &Error	下一个错误(&E)
+Prev E&rror	上一个错误(&R)
+Go to &Date/Time...	转到日期和时间(&D)…
+Go to &Line...	转到行(&L)…
+&Tail	监视(&T)
+Toggle &Tail	切换监视(&T)
+Copy selected line(s)	复制所选行
+Copy line	复制当前行
+Copy all visible	复制所有可见行
+Line numbers	行号
+Go to date/time	转到日期和时间
+Go to line	转到行
+Go to Date/Time	转到日期和时间
+Go to Line	转到行
+Go to	转到
+Line number:	行号：
+Date:	日期：
+Time:	时间：
+Find	查找
+Clear	清除
+Search term:	搜索词：
+Filter by Level	按级别筛选
+Visible Levels	可见级别
+Other	其他
+Other:	其他：
+Show Line Numbers	显示行号
+Show line numbers	显示行号
+Digits:	位数：
+Minimum digits:	最少位数：
+Word Wrap	自动换行
+Word wrap	自动换行
+Horizontal scrollbar	水平滚动条
+Horizontal Scrollbar (disabled when Word Wrap is on)	水平滚动条（自动换行时禁用）
+ESC closes lister window	按 Esc 关闭查看窗口
+Font:	字体：
+Font Size:	字号：
+Font size:	字号：
+Background Color:	背景颜色：
+Appearance	外观
+Appearance:	外观：
+Follow system setting	跟随系统设置
+Auto (System)	自动（系统）
+Always light	始终浅色
+Always dark	始终深色
+Edit colors for	编辑配色
+Edit colors for:	编辑配色：
+Light theme	浅色主题
+Dark theme	深色主题
+View	视图
+Colors	颜色
+Color Rules	颜色规则
+Format	格式
+OK	确定
+Cancel	取消
+Settings – LogViewer	LogViewer 设置
+LogViewer Options	LogViewer 选项
+Level	级别
+Background	背景
+Foreground	前景
+Background:	背景：
+Foreground:	前景：
+Pattern:	匹配文本：
+Pattern (substring):	匹配文本（子串）：
+Enabled	启用
+Use level	指定级别
+Assign level class instead of color:	指定级别而非颜色：
+Use user rules only (disable default levels)	仅使用用户规则（禁用默认级别）
+FG auto	自动前景
+FG Auto	自动前景
+Add	添加
+Update	更新
+Delete	删除
+Auto detect format	自动检测格式
+Auto-detect format	自动检测格式
+Force format:	指定格式：
+Forced Format:	指定格式：
+Custom mode:	自定义模式：
+Custom format definition	自定义格式定义
+Mode	模式
+Delimiter	分隔符
+Delimiter:	分隔符：
+Position	位置
+Field roles:	字段用途：
+TS start/len:	时间起点/长度：
+LVL start/len:	级别起点/长度：
+SRC start/len:	来源起点/长度：
+THR start/len:	线程起点/长度：
+Timestamp field #:	时间戳字段：
+Level field #:	级别字段：
+Timestamp  Start:	时间戳起点：
+Level      Start:	级别起点：
+Len:	长度：
+Timestamp format:	时间戳格式：
+e.g. YYYY/MM/DD hh:nn:ss.zzz	例如 YYYY/MM/DD hh:nn:ss.zzz
+Enable tail when opening file	打开文件时启用监视
+Enable tail when opening a file	打开文件时启用监视
+Tail interval (ms):	监视间隔（毫秒）：
+Check interval (ms):	检查间隔（毫秒）：
+Detected format:	检测到的格式：
+Detected format: -	检测到的格式：-
+Window BG	窗口背景
+Bar Darkmode	深色栏背景
+Default:	默认：
+Custom:	自定义：
+Previous error	上一个错误
+Next error	下一个错误
+Previous warning	上一个警告
+Next warning	下一个警告
+Previous info	上一条信息
+Next info	下一条信息
+Enable tail	启用监视
+Follow end of file	跟随文件末尾
+Synchronize by timestamp	按时间戳同步
+Force log format	指定日志格式
+Filter text	筛选文本
+Clear filter	清除筛选
+Open log file  (Ctrl+O)	打开日志文件 (Ctrl+O)
+Find text in log  (Ctrl+F)	查找日志文本 (Ctrl+F)
+Previous ERROR  (Shift+F5)	上一个错误 (Shift+F5)
+Next ERROR  (F5)	下一个错误 (F5)
+Previous WARN	上一个警告
+Next WARN	下一个警告
+Previous INFO	上一条信息
+Next INFO	下一条信息
+Watch file for new lines  (F6)	监视文件中的新行 (F6)
+Auto-scroll to newest line during tail	自动滚动到最新行
+Open settings dialog	打开设置对话框
+Select automatic detection or force a log format	自动检测或指定日志格式
+Filter visible lines by text  (Ctrl+L)	按文本筛选可见行 (Ctrl+L)
+Look ahead/behind	前后文行数
+Clear filter  (Ctrl+Shift+F)	清除筛选 (Ctrl+Shift+F)
+Ready	就绪
+Unknown	未知
+Unbekannt	未知
+Plain	纯文本
+Custom (user-defined)	自定义
+BG	背景
+FG	前景
+Lines: %d	行数：%d
+Lines: %d | Visible: %d	行数：%d | 可见：%d
+Lines: %d  |  Visible: %d	行数：%d  |  可见：%d
+%s | %s | %s Byte | Format: %s	%s | %s | %s 字节 | 格式：%s
+%s  |  %s  |  %s Byte  |  Format: %s	%s  |  %s  |  %s 字节  |  格式：%s
+Select date and time:	选择日期和时间：
+TS	时间
+Lvl	级别
+Src	来源
+Thr	线程
+Default	默认
+Custom	自定义
+Language:	语言：
+Restart to apply the selected language.	重启后应用所选语言。

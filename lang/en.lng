@@ -1,0 +1,181 @@
+; English reference catalog. Keys and values are separated by a tab.
+Open	Open
+Search	Search
+Options	Options
+Tail	Tail
+Follow	Follow
+Line#	Line#
+Sync	Sync
+Filter:	Filter:
+Auto	Auto
+&File	&File
+&Open...	&Open...
+&Exit	&Exit
+&Edit	&Edit
+Copy &Line	Copy &Line
+Copy &All Visible	Copy &All Visible
+&View	&View
+&Line Numbers	&Line Numbers
+&Word Wrap	&Word Wrap
+&Options...	&Options...
+&Search	&Search
+&Find...	&Find...
+Find &Next	Find &Next
+Find &Previous	Find &Previous
+Clear &Find	Clear &Find
+F&ilter	F&ilter
+&Filter...	&Filter...
+Clear Fi&lter	Clear Fi&lter
+&Navigate	&Navigate
+Next &Error	Next &Error
+Prev E&rror	Prev E&rror
+Go to &Date/Time...	Go to &Date/Time...
+Go to &Line...	Go to &Line...
+&Tail	&Tail
+Toggle &Tail	Toggle &Tail
+Copy selected line(s)	Copy selected line(s)
+Copy line	Copy line
+Copy all visible	Copy all visible
+Line numbers	Line numbers
+Go to date/time	Go to date/time
+Go to line	Go to line
+Go to Date/Time	Go to Date/Time
+Go to Line	Go to Line
+Go to	Go to
+Line number:	Line number:
+Date:	Date:
+Time:	Time:
+Find	Find
+Clear	Clear
+Search term:	Search term:
+Filter by Level	Filter by Level
+Visible Levels	Visible Levels
+Other	Other
+Other:	Other:
+Show Line Numbers	Show Line Numbers
+Show line numbers	Show line numbers
+Digits:	Digits:
+Minimum digits:	Minimum digits:
+Word Wrap	Word Wrap
+Word wrap	Word wrap
+Horizontal scrollbar	Horizontal scrollbar
+Horizontal Scrollbar (disabled when Word Wrap is on)	Horizontal Scrollbar (disabled when Word Wrap is on)
+ESC closes lister window	ESC closes lister window
+Font:	Font:
+Font Size:	Font Size:
+Font size:	Font size:
+Background Color:	Background Color:
+Appearance	Appearance
+Appearance:	Appearance:
+Follow system setting	Follow system setting
+Auto (System)	Auto (System)
+Always light	Always light
+Always dark	Always dark
+Edit colors for	Edit colors for
+Edit colors for:	Edit colors for:
+Light theme	Light theme
+Dark theme	Dark theme
+View	View
+Colors	Colors
+Color Rules	Color Rules
+Format	Format
+OK	OK
+Cancel	Cancel
+Settings – LogViewer	Settings – LogViewer
+LogViewer Options	LogViewer Options
+Level	Level
+Background	Background
+Foreground	Foreground
+Background:	Background:
+Foreground:	Foreground:
+Pattern:	Pattern:
+Pattern (substring):	Pattern (substring):
+Enabled	Enabled
+Use level	Use level
+Assign level class instead of color:	Assign level class instead of color:
+Use user rules only (disable default levels)	Use user rules only (disable default levels)
+FG auto	FG auto
+FG Auto	FG Auto
+Add	Add
+Update	Update
+Delete	Delete
+Auto detect format	Auto detect format
+Auto-detect format	Auto-detect format
+Force format:	Force format:
+Forced Format:	Forced Format:
+Custom mode:	Custom mode:
+Custom format definition	Custom format definition
+Mode	Mode
+Delimiter	Delimiter
+Delimiter:	Delimiter:
+Position	Position
+Field roles:	Field roles:
+TS start/len:	TS start/len:
+LVL start/len:	LVL start/len:
+SRC start/len:	SRC start/len:
+THR start/len:	THR start/len:
+Timestamp field #:	Timestamp field #:
+Level field #:	Level field #:
+Timestamp  Start:	Timestamp  Start:
+Level      Start:	Level      Start:
+Len:	Len:
+Timestamp format:	Timestamp format:
+e.g. YYYY/MM/DD hh:nn:ss.zzz	e.g. YYYY/MM/DD hh:nn:ss.zzz
+Enable tail when opening file	Enable tail when opening file
+Enable tail when opening a file	Enable tail when opening a file
+Tail interval (ms):	Tail interval (ms):
+Check interval (ms):	Check interval (ms):
+Detected format:	Detected format:
+Detected format: -	Detected format: -
+Window BG	Window BG
+Bar Darkmode	Bar Darkmode
+Default:	Default:
+Custom:	Custom:
+Previous error	Previous error
+Next error	Next error
+Previous warning	Previous warning
+Next warning	Next warning
+Previous info	Previous info
+Next info	Next info
+Enable tail	Enable tail
+Follow end of file	Follow end of file
+Synchronize by timestamp	Synchronize by timestamp
+Force log format	Force log format
+Filter text	Filter text
+Clear filter	Clear filter
+Open log file  (Ctrl+O)	Open log file  (Ctrl+O)
+Find text in log  (Ctrl+F)	Find text in log  (Ctrl+F)
+Previous ERROR  (Shift+F5)	Previous ERROR  (Shift+F5)
+Next ERROR  (F5)	Next ERROR  (F5)
+Previous WARN	Previous WARN
+Next WARN	Next WARN
+Previous INFO	Previous INFO
+Next INFO	Next INFO
+Watch file for new lines  (F6)	Watch file for new lines  (F6)
+Auto-scroll to newest line during tail	Auto-scroll to newest line during tail
+Open settings dialog	Open settings dialog
+Select automatic detection or force a log format	Select automatic detection or force a log format
+Filter visible lines by text  (Ctrl+L)	Filter visible lines by text  (Ctrl+L)
+Look ahead/behind	Look ahead/behind
+Clear filter  (Ctrl+Shift+F)	Clear filter  (Ctrl+Shift+F)
+Ready	Ready
+Unknown	Unknown
+Unbekannt	Unknown
+Plain	Plain
+Custom (user-defined)	Custom (user-defined)
+BG	BG
+FG	FG
+Lines: %d	Lines: %d
+Lines: %d | Visible: %d	Lines: %d | Visible: %d
+Lines: %d  |  Visible: %d	Lines: %d  |  Visible: %d
+%s | %s | %s Byte | Format: %s	%s | %s | %s Byte | Format: %s
+%s  |  %s  |  %s Byte  |  Format: %s	%s  |  %s  |  %s Byte  |  Format: %s
+Select date and time:	Select date and time:
+TS	TS
+Lvl	Lvl
+Src	Src
+Thr	Thr
+Default	Default
+Custom	Custom
+Language:	Language:
+Restart to apply the selected language.	Restart to apply the selected language.
